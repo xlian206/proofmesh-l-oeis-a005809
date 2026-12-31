@@ -1,7 +1,8 @@
-# ProofMesh L-oeis-a005809 攻坚结果归档（2026-12-31）
+# ProofMesh L-oeis-a005809 攻坚结果归档（2026-12-31 初版；2027-01-01 修订）
 
 > **状态声明（请先读）**：本仓库记录的是公开未解猜想 **L-oeis-a005809** 的一次攻坚尝试的**部分结果**。
-> **没有完成完整证明，没有发现反例，也没有向 ProofMesh 提交任何 proof。**
+> **没有完成完整证明，没有发现主猜想反例，也没有向 ProofMesh 提交任何 proof。**
+> 2027-01-01 更新：原“最大素因子路线”的核心命题 **P** 已被 q=19 的 19-光滑反例否定；其 3-free 版本 **P′** 也被 q=31 的 31-光滑反例否定。但这些都只是局部路线的反例，**不是主猜想反例**（n=19m 在 p=3 失败，n=31m 在 p=2 失败）。详见下方与归档 §3.4。
 > 本仓库不是平台验证证明或 receipt，请勿把其中的数值观察或推导草稿当作已证定理引用。
 
 ## 结果发布帖
@@ -23,6 +24,19 @@ n^3 \mid \binom{3n}{n}-3 \quad\Longleftrightarrow\quad n \text{ 是奇素数}.
 - [Left to Solve 页面](https://lefttosolve.com/p/oeis-a005809) 为 **Open**（1 of 3 steps proved，至少 12 人尝试、交回 25 次、无已验证解、公开搜索无 \(\le 10^9\) 反例）；
 - 素数方向是已知定理：\(p\ge5\) 时 \(\binom{np}{p}\equiv n\pmod{p^3}\)（Meštrović, [arXiv:1111.3057](https://arxiv.org/abs/1111.3057), §6 eq (35)），取 \(n=3\) 即得；\(p=3\) 时 \(\binom{9}{3}-3=81\)。对应 ProofMesh 节点 `micro_2c7bf2518ffb21ff_1` 已 VERIFIED。
 
+## 2027-01-01 重大更新：命题 P 与 P′ 被反驳
+
+- **命题 P 为假**（q=19）：
+  - \(m_1=2681754075=3^7\cdot5^2\cdot7^3\cdot11\cdot13\)，19-光滑，\(19\nmid m_1\)；
+  - \(m_2=1473154452000000=2^8\cdot3^{14}\cdot5^6\cdot7\cdot11\)，19-光滑，\(19\nmid m_2\)；
+  - 两者均满足 \(19^3\mid\binom{3m}{m}-3\)，且 mod \(19^4\) 分别为 27439、123465（故 \(v_{19}=3\)）。
+- **受限命题 P′（再加 \(3\nmid m\)）也为假**（q=31）：
+  - \(m_3=819760912156590080=2^{19}\cdot5\cdot17^2\cdot19^6\cdot23\)，31-光滑、\(3\nmid m_3\)；
+  - \(\binom{3m_3}{m_3}\bmod31^3=3\)，mod \(31^4=417077\)（故 \(v_{31}=3\)）。
+- **均不能升级为主猜想反例**：\(n=19m_1\) 在 p=3 处 \(v_3(\binom{3n}{n}-3)=1<21\)；\(n=31m_3\) 在 p=2 处 \(\binom{3n}{n}\bmod2^{10}=0\)，故 \(v_2(\binom{3n}{n}-3)=0<57\)，且在 5,17,19,23 处也因 Kummer 进位而局部估值为 0。
+- 精确 Kummer 自动机搜索 q=5..47 共得 20 个 P/P′ 命中；取 \(n=qm\) 后全部在 2 或 3 处失败（17 个偶数命中首败于 2；3 个奇数命中均含 3，首败于 3）。目前未发现奇数且 3-free 的命中（定向搜索亦 0 命中），未发现主猜想反例。
+- **旧结论更正**：\(F(m)\bmod q^3\) **不是周期函数**（\(F(1)=1\)，\(F(1+q^e)\equiv3\pmod{q^3}\) 对 e≥3）；旧“周期 \(q^5\)”说法错误。候选的 q 进制每位 \(d_i\le\lfloor(q-1)/3\rfloor\) 只是充分条件，不是必要条件；正确判据是 2m 倍乘进位的有限自动机（反例 q=5, m=3=3₅）。
+
 ## 本仓库内容
 
 | 文件 / 目录 | 说明 |
@@ -34,19 +48,22 @@ n^3 \mid \binom{3n}{n}-3 \quad\Longleftrightarrow\quad n \text{ 是奇素数}.
 | [原始文件/lean/P3.lean](原始文件/lean/P3.lean) | 已通过 Lean 编译的 p=3 局部定理 |
 | [原始文件/lean/PowTwo.lean](原始文件/lean/PowTwo.lean) | 已通过 Lean 编译的 \(n=2^a\) 局部定理 |
 | [原始文件/sub_reports/](原始文件/sub_reports/) | 10 个子智能体的详细报告 |
+| [原始文件/sub2_reports/](原始文件/sub2_reports/) | 2027-01-01 命题 P 攻坚阶段报告（反例、升级检查、审计、q=5/11/13 分支等） |
+| [原始文件/P_BRIEF.md](原始文件/P_BRIEF.md) | 命题 P 攻坚简报（含每次更正与反例记录） |
 | [原始文件/PROOFMESH_STATUS_excerpt.md](原始文件/PROOFMESH_STATUS_excerpt.md) | 平台状态记录摘录 |
 | [scripts/](scripts/) | 关键数值脚本（根类枚举、modbin、偶数扫描、Granville 验证等） |
 
 ## 主要结果速览
 
-- **p=3 分支完整初等证明**：3 的倍数中只有 \(n=3\) 满足。写 \(n=3^e m\)（\(3\nmid m\)）：\(m>1\) 时 \(v_3(\binom{3n}{n}-3)=1\)；\(m=1\)（\(n=3^e\)）时 \(v_3=4\)，\(e\ge2\) 时 \(4<3e\) 失败。
+- **p=3 分支（非 3 幂分支已 Lean 化）**：3 的倍数中只有 \(n=3\) 满足。写 \(n=3^e m\)（\(3\nmid m\)）：\(m>1\) 时 \(v_3(\binom{3n}{n}-3)=1\)；\(m=1\)（\(n=3^e\)）时 \(v_3=4\)，\(e\ge2\) 时 \(4<3e\) 失败。注：完整初等证明依赖 Granville q=1 窗口估计，其中 \(R_3(3^r m)\equiv1\pmod{3^{3r}}\) 的细节在归档审计中标为待补严格展开；非 3 幂分支已由 `P3.lean` 严格证明。
 - **p-adic 分解与提升**：\(F(n)=\binom{3n}{n}/3=F(m)\prod_{r=1}^e P_r\)，数值验证 \(P_r\equiv1\pmod{p^{3r}}\)、\(v_p(P_r-1)=3r\)；一步 Ljunggren 同余
   \(\binom{3p^e m}{p^e m}\equiv\binom{3p^{e-1}m}{p^{e-1}m}\pmod{p^{3e}}\)；
   \(\binom{3p^e m}{p^e m}\equiv\binom{3m}{m}\pmod{p^3}\)；
   \(e\ge2\) 时 \(\equiv\binom{3pm}{pm}\pmod{p^6}\)。
   （注意：对 \(e\ge2\)，\(\equiv\binom{3m}{m}\pmod{p^{3e}}\) 不成立，反例 \(p=5,e=2,m=1\)。）
 - **Bernoulli–Wolstenholme**：\(\binom{3p}{p}\equiv3-6p^3B_{p-3}\pmod{p^4}\)。非 Wolstenholme 素数处 \(v_p=3\)；已知 Wolstenholme 素数 16843、2124679 处实算 \(v_p=4<6\)，故 \(n=p^2\) 在这两处均失败。数值搜索 \(g(p,m)=v_p(\binom{3pm}{pm}-3)\)：\(p=5,m\le200000\) 最大 5；\(p=7,m\le80000\) 最大 4；未发现 \(g\ge6\)。
-- **最大素因子路线**：奇数合数归结为命题 P：\(q\ge5\) 素数，\(q\nmid m\)，\(m>1\)，\(q^3\mid\binom{3m}{m}-3\Rightarrow P^+(m)>q\)。\(q=5,7,11\) 在完整周期 \(q^5\) 上枚举根类，非平凡 \(q\)-光滑根只有 \(q\) 的幂；P 无一般证明。
+- **最大素因子路线（已被反驳）**：原命题 P（\(q\ge5\) 素数，\(q\nmid m\)，\(m>1\)，\(q^3\mid\binom{3m}{m}-3\Rightarrow P^+(m)>q\)）被 q=19 的 19-光滑反例否定；3-free 版本 P′ 也被 q=31 否定。因此“最大素因子处必败”不能作为主猜想的充分证明。\(q=5,7,11\) 在 \(1\le m\le q^5\) 的根类枚举只是有限数据（F 非周期：m=1 与 m=1+q^e 给出 1 与 3 mod q³）；旧“周期 q⁵”说法错误。
+- **小素因子分支新进展**：q=5 分支 \(n=5^e2^a\) 的 e=1,a≥1 情形有严格 2-adic 排除（\(\binom{15\cdot2^a}{5\cdot2^a}\equiv23\pmod{32}\Rightarrow v_2=2<3a\)）；e≥2,a=0 有严格 5-adic 排除（\(v_5=3<6\le3e\)）；其余指数及 q=7,11,13 分支有大量有限盒数值排除，但通用数字引理未证。
 - **偶数情形**：\(n\le2{,}000{,}000\) 无偶数反例；\(n=2^a\) 时 \(v_2(\binom{3n}{n}-3)=2\)；2-adic 达标候选 1643 个全部在最大奇素因子处失败。
 - **反例搜索**：\(n\le10000\) 精确无合数（恰好 1228 个奇素数）；\(p\le31\) 的 squarefree \(pq\) 无解；\(n<3\times10^5\) 的 mod \(p\) 扫描仅剩 \(791=7\cdot113\)（\(v_7=v_{113}=1\) 仍失败）。**未发现任何合数反例。**
 
@@ -59,11 +76,12 @@ n^3 \mid \binom{3n}{n}-3 \quad\Longleftrightarrow\quad n \text{ 是奇素数}.
 | `原始文件/lean/P3.lean` | 编译 RC=0，无 `sorry` | `three_dvd_not_pow_three_not_dvd`：\(3\mid n\to n\ne0\to(\neg\exists e,\ n=3^e)\to\neg n^3\mid\binom{3n}{n}-3\) |
 | `原始文件/lean/PowTwo.lean` | 编译 RC=0，无 `sorry`，标准公理 | `not_modEq_choose_three_of_pow_two`：\(a\ge1\to\neg\operatorname{Nat.ModEq}((2^a)^3)\,(\binom{3\cdot2^a}{2^a})\,3\) |
 
-未完成：p=3 的 \(n=3^e\) 分支的 Lean 化（数学证明已有）、一般素数幂分支、偶数一般情形。
+未完成：p=3 的 \(n=3^e\) 分支的 Lean 化（数学证明已有）、一般素数幂分支、偶数一般情形、q=5 分支（需 Granville 定理）。命题 P 已被反驳，不再作为待证目标。
 
 ## 复现脚本
 
-- `python scripts/root_classes.py`：枚举 \(q=5,7,11\) 时 \(F(m)\equiv1\pmod{q^3}\) 在 \(1\le m\le q^5\) 的全部根并分解（需要 `sympy`）。
+- `python scripts/p_counterexamples.py`：复现 q=19 的 P 反例、q=31 的 P′ 反例、Kummer 无进位判定与升级失败检查（需要同目录 `modbin.py`）。
+- `python scripts/root_classes.py`：枚举 \(q=5,7,11\) 时 \(F(m)\equiv1\pmod{q^3}\) 在 \(1\le m\le q^5\) 的全部根并分解（仅有限区间数据，不是周期结论；需要 `sympy`）。
 - `scripts/modbin.py`：模 \(n^3\) 计算 \(\binom{3n}{n}\) 的纯 Python 模块（comp-search）。
 - `scripts/binom2.py`、`scripts/even_scan2.py`：偶数情形的 2-adic 扫描。
 - `scripts/granville_search_g.py`、`scripts/granville_verify_special.py`：\(g(p,m)\) 搜索与 Granville/特殊同余验证。

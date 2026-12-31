@@ -13,9 +13,13 @@
   原始文件/lean/P3.lean                    —— 已通过 Lean 编译的 p=3 局部定理
   原始文件/lean/PowTwo.lean                —— 已通过 Lean 编译的 n=2^a 局部定理
   原始文件/sub_reports/*_REPORT.md         —— 10 个子智能体的详细报告
+  原始文件/sub2_reports/*_REPORT.md        —— 2027-01-01 命题 P 攻坚阶段报告（P/P′ 反例、升级检查等）
+  原始文件/P_BRIEF.md                      —— 命题 P 攻坚简报（含每次更正）
   原始文件/PROOFMESH_STATUS_excerpt.md    —— 平台状态记录摘录
 
 GitHub 发布：https://github.com/xlian206/proofmesh-l-oeis-a005809
 
-结论：未完成完整证明；未发现反例；未向 ProofMesh 提交 proof。
+修订（2027-01-01）：命题 P（q-光滑 m ⇒ q³∤C(3m,m)−3）被 q=19 反例否定，
+其 3-free 版本 P′ 也被 q=31 反例否定；均为局部路线反例，不是主猜想反例。
+结论：主猜想未完成完整证明；未发现主猜想反例；未向 ProofMesh 提交 proof。
 这是研究留档，不是平台 proof/receipt，不含任何令牌。

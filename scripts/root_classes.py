@@ -5,11 +5,12 @@
 Used in the L-oeis-a005809 investigation (2026-12-31).
 Requires: Python 3.11+, sympy (for factorint in the printout only).
 
-Observation (verified for q=5,7,11): F(m) mod q^3 is periodic in m with
-period q^5, not q^4.  The roots in 1..q^5 include powers of q (trivial,
-coming from F(qm) == F(m) mod q^3) and nontrivial roots; every nontrivial
-root listed here contains a prime factor > q, so no q-smooth nontrivial
-root occurs for q=5,7,11.
+Observation: F(m) mod q^3 is NOT periodic in m: F(1)=1 while
+F(1+q^e) == 3 (mod q^3) for every e>=3 (checked numerically for q=5,7,11).
+The roots listed here are only the complete list in the finite range
+1<=m<=q^5; every nontrivial root in this range contains a prime factor > q,
+but this does NOT imply Proposition P.  Proposition P is false: q=19 has
+19-smooth roots m=2681754075 and 1473154452000000.
 """
 from sympy import factorint
 
