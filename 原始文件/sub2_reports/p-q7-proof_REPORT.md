@@ -235,3 +235,46 @@ python -X utf8 explore3.py    # 约数十秒；给出 C5/C7 的非零列表
 
 - **严格**：盒 `e≤8,a≤8,b≤8` 内（648 三元组）除素数 `n=7` 外全部 `n³∤C(3n,n)−3`；三条局部排除分别是 b≥1 的 5-adic（模 5 表 T5）、b=0,a≥1 的 2-adic（7^e 非 fibbinary + 引理 A）、a=b=0 的 n=7^e 7-adic（v₇=3 对 e≥2）。
 - **盒外未证**：完整证明归约为 digit 命题 C7（或 C5+D）；这些都是幂的进制数字限制问题，固定模 p^K 周期化不可行，目前只有数值强证据（C5 至 e,a≤300；C7 至 a,b≤100；D 至 e,b≤1500；E/F 至 10^5）。未发现任何反例；`n=7` 是唯一通过局部门槛者且为素数。
+
+---
+
+## 9. Evidence report（跑了什么 / 显示了什么 / 哪些没验证）
+
+### What I ran（跑了什么）
+
+1. 读取 `work_2c7/P_BRIEF.md`、`sub/comp-search/modbin.py`、`sub/even-case/REPORT.md`、`sub/padic-theory/REPORT.md`、`sub2/p-induction/REPORT.md`、`sub2/p-induction/q7.log`、`q7_verify.py`、`verify_key.py`、`pass_sieve.py`、`common.py`、`search_q7_2d.py`、`explore7.py` 等。首次用 `/d/...` 路径读取被 `INVALID_ARGUMENT` 拒绝；改用 `D:/...` 路径后成功。
+2. `mkdir -p /d/数学/.pm/lead/work_2c7/sub2/p-q7-proof && python --version`：目录创建成功；Python 3.11.9。
+3. `python -X utf8 explore.py > explore.out`（读 `explore.out`）：探索 2-adic `F(2m) mod256`（e=1..8,b=0..8）、5-adic（b=1 用 `F(M) mod5^7`，b≥2 用 `F(25M) mod5^7`）、7-adic（e=1 用 `F(N) mod7^4`，e≥2 用 `F(49N) mod7^6`）。
+4. `python -X utf8 explore2.py > explore2.out`：`F(7^e2^a) mod5`（e,a≤40 全分布；e,a≤300 检查 F≡3）；`7^e` fibbinary（e≤2000）；`F(2^a5^b) mod7`（a,b≤40）；`F(7^e2^a) mod7`（e=1..40,a=0..40）。
+5. `python -X utf8 explore3.py > explore3.out`：打印 `F(7^e2^a) mod5`（e,a≤300）非零列表；`F(2^a5^b) mod7`（a,b≤100）非零列表及 7 进制数字；`F(7^e5^b) mod7`（e,b≤60）非零列表；`F(2^a5^b) mod5`（a,b≤60）非零列表。
+6. `python -X utf8 explore4.py > explore4.out`：对 K=3..8、a=1..4 测试 `F(2^a m) mod2^K` 对奇数 m 是否只依赖 m mod64 或存在周期 ≤1024；并打印 m=1..63 的样本。
+7. `python -X utf8 explore5.py > explore5.out`：统计模 5^K / 7^K 周期类中低 K 位尚未被自动机排除的剩余类数。**本次运行使用的 p=5/p=7 自动机指数/因子公式有误；该输出仅作历史探索，未用于任何证明或报告数值。** 修正后的自动机见 `box_tables.py`（p=7）与 REPORT §4.1（p=5）。
+8. `python -X utf8 explore6.py > explore6.out`：`F(2m) mod8/16`（奇 m≤20000）；`F(2^a m) mod8`（a=1..6，奇 m≤5000；a=2..6 对比 a=1，奇 m≤2000）；`F(2m) mod8`（m=7^e5^b，e,b≤30）。
+9. `python -X utf8 explore7.py > explore7.out`：`7^e5^b` fibbinary（e,b≤200）；`7^e5^b mod2^K` 低 K 位无相邻 1 的剩余类（K=4..14）。
+10. `which g++ gcc cl`：无输出（未找到 C++ 编译器）。
+11. `python -X utf8 scan_full.py > scan_full.out`：完整盒 e=1..8,a=0..8,b=0..8 的 v₂、v₅、v₇ 与门槛判定，输出 `scan_full.csv`/`scan_full.txt`；脚本内含 `assert` 检查 a=1 直接模 8 值与引理 A 预测值一致（648 个全部通过）。
+12. `python -X utf8 box_tables.py > box_tables.out`：T5（`F(7^e2^a) mod5` e,a≤8）、T7（`F(2^a5^b) mod7` a,b≤8）、T7a（`F(5^b) mod7` b≤8）、T5a（`F(7^e) mod5` e=1..8），并用修正后的 p=7 Lucas 自动机对 T7 的 81 个值逐项对拍。
+13. 写入/更新 `REPORT.md`；发现 §4.3 曾误把 `F(7^e2^a) mod7` 的 a,b≤40 分布写成 `F(2^a5^b) mod7`，已更正为 `{0:1661,3:1,1:5,5:6,2:5,4:3}`（来自 `explore2.out`）。
+
+### What it showed（显示了什么）
+
+- `explore.out`：2-adic 表中只有 `(e,b)=(2,8)` 的 m 为 fibbinary（`odd=True`），`F(2m) mod256=1`，`v2(F(2m)-3)=1`；其余 m 均有相邻 1，F 偶，v2=0。5-adic 表 b=1..8 全部 v5=0。7-adic 表：e=1 仅 `(a,b)=(0,0)` 通过（程序对 `F(N)-3=0` 返回 K=4；随后用 n=7 的直接精确算 `C(21,7)-3=116277` 得实际 v7=3）；e≥2 仅 `(a,b)=(0,0)` 给出 v7=3，其余全 0。
+- `explore2.out`：`F(7^e2^a) mod5`（e,a≤40）分布 `{0:3659, 2:1}`，无 3；e,a≤300 中 `F≡3 mod5` 计数 0。`7^e` fibbinary 在 e≤2000 无例外。`F(2^a5^b) mod7`（a,b≤40）分布 `{3:1,1:5,5:6,2:5,0:1661,4:3}`，F≡3 仅 `(0,0)`。`F(7^e2^a) mod7`（e=1..40,a=0..40）中 F≡3 恰为 a=0 的 40 个（N=7^e，只由 a=0 给出），a≥1 时值只取 {0,1,2,5}。
+- `explore3.out`：`F(7^e2^a) mod5` 非零（e,a≤300）仅 `[(1,2,2)]`。`F(2^a5^b) mod7` 非零（a,b≤100）共 20 例：`(0,0,3)`；`(a,0)` a=1..6 → `1,5,2,1,5,2`；`(a,2)` a=0..7 → `5,2,1,4,4,1,5,2`；`(a,4)` a=1..5 → `5,2,5,1,4`；其中等于 3 的仅 `(0,0)`。`F(7^e5^b) mod7` 非零（e,b≤60）仅在 b=0（全部 e，值 3）和 b=2（全部 e，值 5），其余 b 全 0。`F(2^a5^b) mod5` 非零（a,b≤60）恰为 `a∈{0,3,4,7}` 且 `b=0..60`（值分别为 3,1,2,2，与 b 无关），其余全 0。
+- `explore4.out`：K=3..8、a=1..4 均输出 “depends only on m mod64? False; found period in m (<=1024): None”，即未发现小周期。
+- `explore5.out`：仅记录低 K 位幸存类随 K 增长（但自动机公式有误，数值不作为证据）。
+- `explore6.out`：`F(2m) mod8` 对奇 m≤20000 的分布 `{7:142,4:872,0:8607,5:96,1:155,3:128}`，出现 3 的 m 包括 137,145,265,289,521,549,…；`F(2^a m) mod8` 对 a=1..6、奇 m≤5000 全相等；`m=7^e5^b`（e,b≤30）无一使 `F(2m)≡3 mod8`。
+- `explore7.out`：`7^e5^b`（e,b≤200）fibbinary 仅 `(2,8)`；低 K 位无相邻 1 的剩余类计数 K=4:6、K=5:20、K≥6 >40（未穷尽计数），说明低 K 位不能有限覆盖全部 (e,b)。
+- `scan_full.out`：`total triples: 648`；`all_ok count: 1`；`all_ok triples: [(1, 0, 0)]`；`a>=1 triples: 576 ok2: 0`；`b>=1 triples: 576 ok5: 0`；`e>=1 triples: 648 ok7: 1`；失败归因 `{'all_ok': 1, '5+7': 64, '2+7': 64, '2+5+7': 512, '7': 7}`；`v2 distribution over a>=1: {0:568, 1:8}`；`v5 distribution over b>=1: {0:576}`；`v7 distribution: {0:640, 3:8}`。
+- `box_tables.out`：T5 仅 `((1,2),2)` 非零，其余全 0；T7 等于 3 仅 `[(0,0)]`；T7 非零 20 例与 `explore3` 一致；T7a `[3,0,5,0,0,0,0,0,0]`；T5a 全 0；修正 p=7 自动机与全部 81 个 T7 值匹配。
+- 读取的 p-induction 输出（未重跑其脚本）：`q7.log` Q7-3 `7^e5^b` fibbinary 例外 `[(2,8)]`（e,b≤1500）；Q7-4 例外 (2,8) 的 v2=1（a=0..6）；Q7-5 `5^b` base-7 自动机 b≤100000 经 120 位后幸存 `[0,2]`；Q7-6 `7^e` base-5 自动机 e≤100000 幸存 `[0]`；`REPORT.md §1.3` 给出引理 A 证明。
+
+### What I did not verify（哪些没验证）
+
+- **未证明 C5、C7、D 的全称版本**：C5 只算到 e,a≤300（不是所有 e,a）；C7 只算到 a,b≤100（不是所有 a,b）；D 本目录只复验 e,b≤200，p-induction 声称 e,b≤1500 未由我重跑脚本。故一般 e,a,b 的全称结论只是条件性归约（C7 ⇒ 全部；或 C5+D ⇒ 全部）。
+- **未独立重跑 p-induction 的脚本/日志**（Q7-3..Q7-6、q5/q11/q13 等）；引理 D/E/F 的数值范围来自其 REPORT/log；引理 A 的证明只阅读未形式化/未 Lean 检查。
+- **未重新证明或独立验证 (J1) Jacobsthal 与 (J2) Ljunggren 两步同余**；直接引用 `sub/padic-theory/REPORT.md` 与 `sub2/p-induction/REPORT.md` 的整理。`scan_full.py` 中 e≥2 的 v7、b≥2 的 v5 与 a≥2 的 v2 依赖这些引理/引理 A。
+- **未在本会话重跑 `modbin.py` 自带的 self-test，也未用 `math.comb` 对 modbin 做逐项对拍**；T5/T7 的小表由 modbin 计算，p=7 自动机与 T7 的 81 项对拍一致；p=5 的修正自动机只在 REPORT §4.1 描述，未写入脚本与 T5 对拍。
+- **未进行 C++ 允许数字集合穷举**：`which g++ gcc cl` 无输出，环境无 C++ 编译器，故未做超越 e,a≤300 / a,b≤100 的穷举。未运行任何新的反例搜索。
+- **未调用 ProofMesh**；未修改 lead 的归档/GitHub/文件；未验证 lead 归档中的其他 q 分支结论。
+- **未对一般大指数做 2-adic 高次 v₂ 或 7-adic 高次 v₇ 的直接 modbin 精算**（e>8 或 box 外的 `F(7^eN) mod7^{3e}` 等）；盒内相关值由 (J1)/(J2)/引理 A 推导，而非逐个 `p^{3e}` 模表直算。
