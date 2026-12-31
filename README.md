@@ -4,6 +4,10 @@
 > **没有完成完整证明，没有发现反例，也没有向 ProofMesh 提交任何 proof。**
 > 本仓库不是平台验证证明或 receipt，请勿把其中的数值观察或推导草稿当作已证定理引用。
 
+## 结果发布帖
+
+公开结果发布帖（置顶 Issue）：<https://github.com/xlian206/proofmesh-l-oeis-a005809/issues/1>
+
 ## 命题
 
 对整数 \(n>1\)：
