@@ -1,0 +1,21 @@
+﻿4证明 · L-oeis-a005809 归档说明
+====================================
+
+归档内容：ProofMesh 任务 L-oeis-a005809（OEIS A005809 / TheoremDB P11704 公开猜想）
+2026-12-31 攻关结果。
+
+主文件：
+  13_L-oeis-a005809_公开猜想攻坚结果归档_2026-12-31.txt
+  13_L-oeis-a005809_公开猜想攻坚结果归档_2026-12-31.docx
+
+辅助文件：
+  原始文件/FINAL_REPORT.md                —— 总报告 Markdown
+  原始文件/lean/P3.lean                    —— 已通过 Lean 编译的 p=3 局部定理
+  原始文件/lean/PowTwo.lean                —— 已通过 Lean 编译的 n=2^a 局部定理
+  原始文件/sub_reports/*_REPORT.md         —— 10 个子智能体的详细报告
+  原始文件/PROOFMESH_STATUS_excerpt.md    —— 平台状态记录摘录
+
+GitHub 发布：https://github.com/xlian206/proofmesh-l-oeis-a005809
+
+结论：未完成完整证明；未发现反例；未向 ProofMesh 提交 proof。
+这是研究留档，不是平台 proof/receipt，不含任何令牌。
