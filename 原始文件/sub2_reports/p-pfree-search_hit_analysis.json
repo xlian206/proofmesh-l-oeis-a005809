@@ -8601,5 +8601,2375 @@
   ],
   "verdict": "fails at r=2",
   "source": "q103_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "713212",
+  "n": "76313684",
+  "factorization": {
+   "2": 2,
+   "37": 1,
+   "61": 1,
+   "79": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=2; v2(C-3)=0; need >=6 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 37,
+    "exp": 1,
+    "C3M_M_mod_r3": 25974,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 1,
+    "C3M_M_mod_r3": 21289,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   37,
+   61,
+   79
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "31499062000",
+  "n": "3370399634000",
+  "factorization": {
+   "2": 4,
+   "5": 3,
+   "7": 3,
+   "17": 1,
+   "37": 1,
+   "73": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=4; v2(C-3)=0; need >=12 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 4,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 37,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   7,
+   17,
+   37,
+   73
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "3795169157120",
+  "n": "406083099811840",
+  "factorization": {
+   "2": 13,
+   "5": 1,
+   "11": 1,
+   "31": 1,
+   "43": 1,
+   "71": 1,
+   "89": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=13; v2(C-3)=0; need >=39 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 13,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 71,
+    "exp": 1,
+    "C3M_M_mod_r3": 110476,
+    "pass_necessary": false
+   },
+   {
+    "prime": 89,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   11,
+   31,
+   43,
+   71,
+   89
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "4982335920562",
+  "n": "533109943500134",
+  "factorization": {
+   "2": 1,
+   "7": 1,
+   "11": 2,
+   "13": 1,
+   "23": 1,
+   "47": 2,
+   "61": 1,
+   "73": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=1; v2(C-3)=0; need >=3 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 47,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   11,
+   13,
+   23,
+   47,
+   61,
+   73
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "27174647605952",
+  "n": "2907687293836864",
+  "factorization": {
+   "2": 6,
+   "7": 1,
+   "11": 2,
+   "37": 1,
+   "41": 1,
+   "47": 1,
+   "79": 1,
+   "89": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=6; v2(C-3)=0; need >=18 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 6,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 37,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 47,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 89,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   11,
+   37,
+   41,
+   47,
+   79,
+   89
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "574065086125762",
+  "n": "61424964215456534",
+  "factorization": {
+   "2": 1,
+   "7": 1,
+   "11": 1,
+   "17": 2,
+   "31": 1,
+   "41": 1,
+   "43": 1,
+   "53": 1,
+   "61": 1,
+   "73": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=1; v2(C-3)=0; need >=3 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 40678,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 149212,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   11,
+   17,
+   31,
+   41,
+   43,
+   53,
+   61,
+   73
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "807438231740525",
+  "n": "86395890796236175",
+  "factorization": {
+   "5": 2,
+   "7": 1,
+   "11": 2,
+   "19": 1,
+   "23": 1,
+   "29": 1,
+   "31": 3,
+   "101": 1
+  },
+  "is_odd": true,
+  "three_free": true,
+  "odd_and_three_free": true,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=0 (vacuous); v2(C-3)=0",
+  "pass2": true,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 5,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 101,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   5,
+   7,
+   11,
+   19,
+   23,
+   29,
+   31,
+   101
+  ],
+  "verdict": "fails at r=5",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "1307636107444856",
+  "n": "139917063496599592",
+  "factorization": {
+   "2": 3,
+   "7": 2,
+   "17": 2,
+   "31": 1,
+   "41": 1,
+   "53": 3,
+   "61": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=3; v2(C-3)=0; need >=9 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   17,
+   31,
+   41,
+   53,
+   61
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "1488741690303175",
+  "n": "159295360862439725",
+  "factorization": {
+   "5": 2,
+   "7": 6,
+   "11": 1,
+   "73": 1,
+   "79": 2,
+   "101": 1
+  },
+  "is_odd": true,
+  "three_free": true,
+  "odd_and_three_free": true,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=0 (vacuous); v2(C-3)=0",
+  "pass2": true,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 5,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 6,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 10658,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 101,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   5,
+   7,
+   11,
+   73,
+   79,
+   101
+  ],
+  "verdict": "fails at r=5",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "1949578700004182",
+  "n": "208604920900447474",
+  "factorization": {
+   "2": 1,
+   "13": 4,
+   "17": 2,
+   "19": 2,
+   "41": 1,
+   "79": 1,
+   "101": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=1; v2(C-3)=0; need >=3 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 4,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 101,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   13,
+   17,
+   19,
+   41,
+   79,
+   101
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "2736788327489216",
+  "n": "292836351041346112",
+  "factorization": {
+   "2": 6,
+   "7": 5,
+   "11": 1,
+   "13": 1,
+   "31": 1,
+   "61": 1,
+   "97": 2
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=6; v2(C-3)=0; need >=18 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 6,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 5,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 97,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   11,
+   13,
+   31,
+   61,
+   97
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "3076626343574080",
+  "n": "329199018762426560",
+  "factorization": {
+   "2": 6,
+   "5": 1,
+   "11": 2,
+   "17": 2,
+   "29": 1,
+   "37": 1,
+   "43": 1,
+   "59": 1,
+   "101": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=6; v2(C-3)=0; need >=18 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 6,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 37,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 59,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 101,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   11,
+   17,
+   29,
+   37,
+   43,
+   59,
+   101
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "3776175135128018",
+  "n": "404050739458697926",
+  "factorization": {
+   "2": 1,
+   "7": 3,
+   "41": 1,
+   "43": 2,
+   "89": 3,
+   "103": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=1; v2(C-3)=0; need >=3 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 89,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 103,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   41,
+   43,
+   89,
+   103
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "4223127255662978",
+  "n": "451874616355938646",
+  "factorization": {
+   "2": 1,
+   "13": 5,
+   "23": 1,
+   "29": 2,
+   "41": 1,
+   "71": 1,
+   "101": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=1; v2(C-3)=0; need >=3 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 5,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 71,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 101,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   13,
+   23,
+   29,
+   41,
+   71,
+   101
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "11267553648596960",
+  "n": "1205628240399874720",
+  "factorization": {
+   "2": 5,
+   "5": 1,
+   "11": 1,
+   "13": 1,
+   "17": 2,
+   "19": 1,
+   "23": 1,
+   "29": 1,
+   "43": 1,
+   "53": 1,
+   "59": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=5; v2(C-3)=0; need >=15 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 5,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 59,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   43,
+   53,
+   59
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "17207845191447820",
+  "n": "1841239435484916740",
+  "factorization": {
+   "2": 2,
+   "5": 1,
+   "7": 2,
+   "13": 1,
+   "19": 1,
+   "43": 1,
+   "53": 1,
+   "61": 2,
+   "83": 1,
+   "101": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=2; v2(C-3)=0; need >=6 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 83,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 101,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   7,
+   13,
+   19,
+   43,
+   53,
+   61,
+   83,
+   101
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "52293250674745220",
+  "n": "5595377822197738540",
+  "factorization": {
+   "2": 2,
+   "5": 1,
+   "7": 2,
+   "17": 1,
+   "19": 1,
+   "23": 3,
+   "41": 1,
+   "61": 2,
+   "89": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=2; v2(C-3)=0; need >=6 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 3,
+    "C3M_M_mod_r3": 2116,
+    "pass_necessary": false
+   },
+   {
+    "prime": 41,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 89,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   7,
+   17,
+   19,
+   23,
+   41,
+   61,
+   89
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "158192192008368991",
+  "n": "16926564544895482037",
+  "factorization": {
+   "11": 2,
+   "17": 1,
+   "23": 1,
+   "29": 1,
+   "53": 3,
+   "73": 1,
+   "103": 2
+  },
+  "is_odd": true,
+  "three_free": true,
+  "odd_and_three_free": true,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=0 (vacuous); v2(C-3)=0",
+  "pass2": true,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 11,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 103,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   11,
+   17,
+   23,
+   29,
+   53,
+   73,
+   103
+  ],
+  "verdict": "fails at r=11",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "177145119256330108",
+  "n": "18954527760427321556",
+  "factorization": {
+   "2": 2,
+   "13": 1,
+   "19": 1,
+   "31": 2,
+   "61": 2,
+   "73": 2,
+   "97": 2
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=2; v2(C-3)=0; need >=6 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 61,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 97,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   13,
+   19,
+   31,
+   61,
+   73,
+   97
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "209409742653428000",
+  "n": "22406842463916796000",
+  "factorization": {
+   "2": 5,
+   "5": 3,
+   "17": 3,
+   "19": 1,
+   "43": 2,
+   "53": 1,
+   "59": 1,
+   "97": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=5; v2(C-3)=0; need >=15 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 5,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 59,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 97,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   17,
+   19,
+   43,
+   53,
+   59,
+   97
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "223409332644845932",
+  "n": "23904798592998514724",
+  "factorization": {
+   "2": 2,
+   "13": 3,
+   "23": 1,
+   "31": 2,
+   "53": 2,
+   "71": 1,
+   "73": 1,
+   "79": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=2; v2(C-3)=0; need >=6 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 71,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 301709,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   13,
+   23,
+   31,
+   53,
+   71,
+   73,
+   79
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "439552308265378000",
+  "n": "47032096984395446000",
+  "factorization": {
+   "2": 4,
+   "5": 3,
+   "7": 2,
+   "11": 1,
+   "29": 1,
+   "31": 2,
+   "43": 1,
+   "59": 1,
+   "73": 1,
+   "79": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=4; v2(C-3)=0; need >=12 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 4,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 2838,
+    "pass_necessary": false
+   },
+   {
+    "prime": 59,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   7,
+   11,
+   29,
+   31,
+   43,
+   59,
+   73,
+   79
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "507292166020990016",
+  "n": "54280261764245931712",
+  "factorization": {
+   "2": 6,
+   "19": 4,
+   "23": 3,
+   "31": 1,
+   "47": 2,
+   "73": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=6; v2(C-3)=0; need >=18 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 6,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 4,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 47,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 73,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   19,
+   23,
+   31,
+   47,
+   73
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "988376901860343824",
+  "n": "105756328499056789168",
+  "factorization": {
+   "2": 4,
+   "19": 1,
+   "23": 1,
+   "31": 1,
+   "37": 1,
+   "53": 1,
+   "67": 2,
+   "79": 2,
+   "83": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=4; v2(C-3)=0; need >=12 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 4,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 23,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 37,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 53,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 67,
+    "exp": 2,
+    "C3M_M_mod_r3": 193027,
+    "pass_necessary": false
+   },
+   {
+    "prime": 79,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 83,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   19,
+   23,
+   31,
+   37,
+   53,
+   67,
+   79,
+   83
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "1137375961665352136",
+  "n": "121699227898192678552",
+  "factorization": {
+   "2": 3,
+   "7": 2,
+   "13": 5,
+   "17": 1,
+   "37": 1,
+   "43": 1,
+   "59": 2,
+   "83": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=3; v2(C-3)=0; need >=9 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 3,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 7,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 13,
+    "exp": 5,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 17,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 37,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 43,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 59,
+    "exp": 2,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 83,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   7,
+   13,
+   17,
+   37,
+   43,
+   59,
+   83
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
+ },
+ {
+  "q": 107,
+  "m": "1145440943945576960",
+  "n": "122562181002176734720",
+  "factorization": {
+   "2": 9,
+   "5": 1,
+   "11": 1,
+   "19": 4,
+   "29": 1,
+   "31": 1,
+   "47": 1,
+   "83": 1,
+   "89": 1
+  },
+  "is_odd": false,
+  "three_free": true,
+  "odd_and_three_free": false,
+  "verify_C_mod_q3_modbin": 3,
+  "verify_ok": true,
+  "two_adic": "a2=9; v2(C-3)=0; need >=27 -> FAIL",
+  "pass2": false,
+  "three_adic": "a3=0 (vacuous); v3(C-3)=1",
+  "pass3": true,
+  "local_checks": [
+   {
+    "prime": 2,
+    "exp": 9,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 5,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 11,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 19,
+    "exp": 4,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 29,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 31,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 47,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 83,
+    "exp": 1,
+    "C3M_M_mod_r3": 530453,
+    "pass_necessary": false
+   },
+   {
+    "prime": 89,
+    "exp": 1,
+    "C3M_M_mod_r3": 0,
+    "pass_necessary": false
+   },
+   {
+    "prime": 107,
+    "exp": 1,
+    "C3M_M_mod_r3": 3,
+    "pass_necessary": true,
+    "pass_exact": true
+   }
+  ],
+  "failing_primes": [
+   2,
+   5,
+   11,
+   19,
+   29,
+   31,
+   47,
+   83,
+   89
+  ],
+  "verdict": "fails at r=2",
+  "source": "q107_L9_tf.json"
  }
 ]
