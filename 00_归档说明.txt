@@ -11,11 +11,12 @@
 辅助文件：
   原始文件/FINAL_REPORT.md                —— 总报告 Markdown
   原始文件/R2_SUMMARY.md                   —— 第二轮定向攻坚总结（10 个方向）
+  原始文件/R3_SUMMARY.md                   —— 第三轮方案 A 总结（q=167..181 扩展搜索 + CUBE 扫描）
   原始文件/P_ROUND2_BRIEF.md               —— 第二轮简报
   原始文件/lean/P3.lean                    —— 已通过 Lean 编译的 p=3 局部定理
   原始文件/lean/PowTwo.lean                —— 已通过 Lean 编译的 n=2^a 局部定理
   原始文件/sub_reports/*_REPORT.md         —— 10 个子智能体的详细报告
-  原始文件/sub2_reports/*_REPORT.md        —— 2027-01-01 命题 P 攻坚阶段报告（th-* 第一轮 20 方向、r2-* 第二轮 10 方向）
+  原始文件/sub2_reports/*_REPORT.md        —— 2027-01-01 命题 P 攻坚阶段报告（th-* 第一轮 20 方向、r2-* 第二轮 10 方向、r3-* 方案 A）
   原始文件/P_BRIEF.md                      —— 命题 P 攻坚简报（含每次更正）
   原始文件/PROOFMESH_STATUS_excerpt.md    —— 平台状态记录摘录
 
@@ -26,5 +27,6 @@ GitHub 发布：https://github.com/xlian206/proofmesh-l-oeis-a005809
 （m=2242702526034641）否定；q=53..151 的 3-free 搜索共得 397 个命中，
 连同 q≤47 的 20 个共 417 个局部命中，全部未升级为主猜想反例。
 第二轮（第 16 版）：r2-* 10 个方向；累计 489 个局部命中全部未升级；SQUARE-PP 被反驳；CUBE 完全分解覆盖 51 个 (p,a)；主猜想仍开放。
+第三轮（第 17 版，方案 A）：q=167..181 的 L=8 搜索新增 222 个局部命中（累计 711，全部未升级）；下界 P⁺(n)≥191 或 n≥139⁹；CUBE 部分分解证书扫描到 r≤10⁹。
 结论：主猜想未完成完整证明；未发现主猜想反例；未向 ProofMesh 提交 proof。
 这是研究留档，不是平台 proof/receipt，不含任何令牌。
