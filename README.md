@@ -9,6 +9,8 @@
 
 公开结果发布帖（置顶 Issue）：<https://github.com/xlian206/proofmesh-l-oeis-a005809/issues/1>
 
+研究讨论帖（GitHub Discussions，Announcements）：<https://github.com/xlian206/proofmesh-l-oeis-a005809/discussions/2>
+
 ## 命题
 
 对整数 \(n>1\)：
