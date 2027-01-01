@@ -1,4 +1,4 @@
-﻿4证明 · L-oeis-a005809 归档说明
+4证明 · L-oeis-a005809 归档说明
 ====================================
 
 归档内容：ProofMesh 任务 L-oeis-a005809（OEIS A005809 / TheoremDB P11704 公开猜想）
@@ -13,15 +13,24 @@
   原始文件/lean/P3.lean                    —— 已通过 Lean 编译的 p=3 局部定理
   原始文件/lean/PowTwo.lean                —— 已通过 Lean 编译的 n=2^a 局部定理
   原始文件/sub_reports/*_REPORT.md         —— 10 个子智能体的详细报告
-  原始文件/sub2_reports/*_REPORT.md        —— 2027-01-01 命题 P 攻坚阶段报告（P/P′/P″ 反例、升级检查等）
+  原始文件/sub2_reports/*_REPORT.md        —— 2027-01-01 命题 P 攻坚与 20 个理论方向报告（P/P′/P″ 反例、升级检查、th-* 等）
+  原始文件/sub2_reports/th-three_Full.lean      —— p=3 全分支 Lean 定理（RC=0，无 sorry）
+  原始文件/sub2_reports/th-lean_PureThree.lean  —— 纯 3 幂分支 Lean 定理（RC=0，无 sorry）
+  原始文件/sub2_reports/th-data_hits417.csv     —— 417 条局部命中的完整数据集
   原始文件/P_BRIEF.md                      —— 命题 P 攻坚简报（含每次更正）
   原始文件/PROOFMESH_STATUS_excerpt.md    —— 平台状态记录摘录
 
 GitHub 发布：https://github.com/xlian206/proofmesh-l-oeis-a005809
 
-修订（2027-01-01）：命题 P（q-光滑 m ⇒ q³∤C(3m,m)−3）被 q=19 反例否定，
+修订（2027-01-01，第 15 版）：命题 P（q-光滑 m ⇒ q³∤C(3m,m)−3）被 q=19 反例否定，
 其 3-free 版本 P′ 也被 q=31 反例否定；其奇数且 3-free 版本 P″ 也被 q=59 反例
 （m=2242702526034641）否定；q=53..151 的 3-free 搜索共得 397 个命中，
 连同 q≤47 的 20 个共 417 个局部命中，全部未升级为主猜想反例。
+理论攻坚：p=3 全分支已完整证明并 Lean 化；偶数 2-adic 必败命题被 n=274 及
+无穷族反驳（n=274 在 137 处失败，全族奇数局部失败未证）；r=2 正确提升为
+C(3n,n)≡5·C(3N,N) (mod 8)；素数幂、两素因子、局部提升塔、非周期性、
+反例下界等 20 个方向的结果见归档与 sub2_reports/th-*。
+数据更正：并非所有命中 v_q=3；q=127 的 m=357711268049422346 有 v_127≥4，
+q=29 的 m=22039290 有 v_29=4 精确，其余命中在 q 处精确 v_q=3。
 结论：主猜想未完成完整证明；未发现主猜想反例；未向 ProofMesh 提交 proof。
 这是研究留档，不是平台 proof/receipt，不含任何令牌。

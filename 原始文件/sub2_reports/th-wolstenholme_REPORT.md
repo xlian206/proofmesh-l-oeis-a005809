@@ -191,7 +191,7 @@ $$\log\frac13\binom{3p}{p}\equiv 2pH_1-2p^2H_2+\frac83p^3H_3-4p^4H_4\pmod{p^6}.$
 $$e^u-1\equiv u\pmod{p^6}$$
 （$u^2/2\in p^6\mathbb Z_p$，$u^3/6\in p^9\mathbb Z_p$，……）。
 
-> 注：本节只使用引理 2.1 的 (2)(3)（即 Tauraso 的已发表同余），并对 $p=7,\dots,59$ 用精确有理数数值核验（脚本 `verify_formula.py`、`verify_clean.py`、检查 $p=7$ 的附加脚本）。核验全部通过。
+> 注：本节只使用引理 2.1 的 (2)(3)（即 Tauraso 的已发表同余），并对 $p=7$ 与 $p=11,\dots,47$ 用精确有理数数值核验（脚本 `verify_p7.py`、`verify_formula.py`、`verify_clean.py`）。核验全部通过。
 
 ---
 
@@ -326,7 +326,7 @@ $$\binom{ap^r}{bp^r}\equiv\binom{ap^{r-1}}{bp^{r-1}}\pmod{p^{3r-\varepsilon_p}},
 
 **证明定理 D.**
 
-取 $a=3,b=1,r=a$（$p\ge5$）：
+在引理 3.3 中取 $a=3,\ b=1,\ r=a$（这里引理的 $r$ 取为素数幂指数 $a$；$p\ge5$）：
 $$\binom{3p^a}{p^a}\equiv\binom{3p^{a-1}}{p^{a-1}}\pmod{p^{3a}}.$$
 对 $a=2$ 得 $\binom{3p^2}{p^2}\equiv\binom{3p}{p}\pmod{p^6}$；对 $a\ge3$，链式使用上式，每一步模 $p^{3j}\ge p^6$（$j\ge2$），故
 $$\binom{3p^a}{p^a}\equiv\binom{3p}{p}\pmod{p^6}\qquad(a\ge2),$$
@@ -438,7 +438,7 @@ $$\binom{3^{a+1}}{3^a}\equiv84\pmod{3^5}\qquad(a\ge2).$$
 - 主展开 $\binom{3p}{p}-3\equiv p^3[6(a-b)+p^2(8c-12d)+6p^3(a-b)^2]\pmod{p^7}$（赋值 $\ge7$）；
 - Tauraso 的 $H_1$ 模 $p^5$、$H_3$ 模 $p^3$、$H_4$ 模 $p^2$ 公式；
 - (3.1),(3.2) 与 (3.9) 的关键恒等式。
-`verify_clean.py` 核对 (3.1),(3.2),(3.5) 的 $p^5$/$p^6$ 形式及 $v_p$ 关系（$p=7,\dots,47$）。$p=7$ 的 Tauraso 公式另行核对通过。
+`verify_clean.py` 核对 (3.1),(3.2),(3.5) 的 $p^5$/$p^6$ 形式及 $v_p$ 关系（$p=7,\dots,47$；$p=7$ 时 (3.5) 两边甚至完全相等）；`verify_p7.py` 单独核对 $p=7$ 的 Tauraso 公式与 (B.1) 模 $p^6$（见附录 B 说明）。
 
 ### 4.2 独立 Wolstenholme 素数扫描（$p\le30000$）
 
@@ -493,7 +493,7 @@ $$\text{McIntosh 猜想}\iff\forall p\ge7,\ p^5\nmid\binom{3p}{p}-3\iff\forall p
 
 ### 5.3 其它猜想 / 开放
 
-- 是否存在无穷多个 Wolstenholme 素数：开放（启发式预期 $\sim\log\log x$ 个）。
+- 是否存在无穷多个 Wolstenholme 素数：开放（随机模型/启发式预期有无穷多个，$x$ 以下约 $\log\log x$ 个量级）。
 - 是否存在素数 $p$ 使 $p^5\mid\binom{3p}{p}-3$（等价 $p^4\mid H_{p-1}$）：无已知例子；McIntosh 猜想断言不存在。
 - 是否存在 $p$ 使 $p^6\mid\binom{3p}{p}-3$：无已知例子；若存在则必先满足 $p^5\mid\binom{3p}{p}-3$，故 McIntosh 猜想排除之。
 - 主猜想对一般合数 $n$：开放；本报告的素数幂归约（定理 D）只处理 $n=p^a$。
@@ -526,7 +526,7 @@ $$6H_{p-1}-6pH_{p-1}^{(2)}+8p^2H_{p-1}^{(3)}-12p^3H_{p-1}^{(4)}\equiv0\pmod{p^5}
    \binom{3p}{p}-3\equiv9\left(\binom{2p-1}{p-1}-1\right)\pmod{p^5};$$
    到模 $p^6$ 出现偏差 $72p^5B_{p-5}/(p-5)$。因此 $p^5\mid\binom{3p}{p}-3$ 恰好等价于 $p^5\mid\binom{2p-1}{p-1}-1$，而后者由 McIntosh 猜想（及 $p<10^{11}$ 计算）主导。这是本报告最直接的“与已知结果的关系”。
 3. **McIntosh 1995**：McIntosh 证明了对 $p\ge7$，$\binom{2p-1}{p-1}\equiv1-p^2H_{p-1}^{(2)}\pmod{p^5}$，并猜想不存在 $p$ 使 $\binom{2p-1}{p-1}\equiv1\pmod{p^5}$。本报告的 (3.1) 与 $p^5$ 判据等价于该猜想。
-4. **Tauraso 2009 / Sun 2000 / Glaisher 1900**：本报告 §3 的证明直接建立在 Tauraso 的 $H_1$ 模 $p^5$、$H_3,H_4$ 模 $p^3,p^2$ 同余（Tauraso arXiv:0906.5150 的 (i) 与 Theorem 2.1；原始来源含 Sun 2000、Glaisher 1900）之上；这些引理已对 $p\le59$ 精确核验。
+4. **Tauraso 2009 / Sun 2000 / Glaisher 1900**：本报告 §3 的证明直接建立在 Tauraso 的 $H_1$ 模 $p^5$、$H_3,H_4$ 模 $p^3,p^2$ 同余（Tauraso arXiv:0906.5150 的 (i) 与 Theorem 2.1；原始来源含 Sun 2000、Glaisher 1900）之上；这些引理已对 $p=7$ 与 $11\le p\le47$ 精确核验（`verify_p7.py`、`verify_formula.py`；相关幂和的 Faulhaber 同余另对 $p=7,\dots,59$ 核验，见 `check_bernoulli_sums.py`）。
 5. **Meštrović 2011/2012/2015**：给出了 Wolstenholme 素数的高阶同余（$\binom{2p-1}{p-1}\bmod p^8$ 等）与 $p$-进展开；本报告的 $p^6$ 判据与之互补：这里处理的是 $\binom{3p}{p}-3$ 而非 $\binom{2p-1}{p-1}-1$，但在 $p^5$ 层重合于 McIntosh 判据。
 6. **Kumar 2026（arXiv:2610.25248）**：用调和和刻画 Lucas 同余 $D(p^n)$；其 Corollary 6.1(c) 给出 $(0,0)\in D(p^5)\iff H_{p-1}\equiv0\pmod{p^4}$，与定理 B 的 $p^4\mid H_{p-1}$ 判据一致；其文中指出“仅 $16843,2124679$ 可能，且二者均不满足 $\binom{2p-1}{p-1}\equiv1\pmod{p^5}$”，与定理 E 吻合。
 7. **Booker–Hathi–Mossinghoff–Trudgian 2022（arXiv:2101.11157）**：证明 $10^{11}$ 以下无其它 Wolstenholme 素数（仅 $16843,2124679$），这是定理 D 无条件数值结论的关键输入。
@@ -540,7 +540,7 @@ $$6H_{p-1}-6pH_{p-1}^{(2)}+8p^2H_{p-1}^{(3)}-12p^3H_{p-1}^{(4)}\equiv0\pmod{p^5}
 
 1. **$p^5$ 层（McIntosh 方向）**：$p^5\mid\binom{3p}{p}-3\iff p^4\mid H_{p-1}$。若要证明素数幂无例外，等价于证明不存在 $p^4\mid H_{p-1}$。目前 $p<10^{11}$ 已验证；若要扩展搜索，可直接对 Wolstenholme 素数候选使用 $H_{p-1}\bmod p^4$ 或 $\beta\bmod p^2$ 判据（比直接算 $\binom{3p}{p}$ 省很多）。建议沿 Booker et al. 的 Wolstenholme 素数搜索框架检查 $p^4\mid H_{p-1}$。
 2. **$p^6$ 层**：即使出现 $p^5$ 命中（$p^4\mid H_{p-1}$），还需验证 $h\equiv-6B_{p-5}/(p-5)\pmod p$（或 $\alpha$ 形式 (3.10)）。这是一个额外的 $\bmod p$ 条件，可并入搜索。
-3. **理论**：尝试证明 $\beta$ 对 Wolstenholme 素数不可能是 $p^2$ 的倍数（或找到反例）。本报告观察到 $\beta/p\bmod p$ 与 $B_{p-5}$、$B_{p-3}/p$ 没有小系数线性关系（两个 Wolstenholme 素数数据点：$\beta/p=10083,812187$），提示它依赖 $B_{2p-4}\bmod p^2$ 的高阶 Kummer 信息，可能需要 $p$-进 $L$-函数/Kummer 同余的新输入。
+3. **理论**：尝试证明 $\beta$ 对 Wolstenholme 素数不可能是 $p^2$ 的倍数（或找到反例）。本报告在两个 Wolstenholme 素数数据点（$\beta/p=10083,812187$）上对小分子分母系数穷举，未找到 $\beta/p\bmod p$ 与 $B_{p-5}$、$B_{p-3}/p$ 的小系数线性关系，提示它依赖 $B_{2p-4}\bmod p^2$ 的高阶 Kummer 信息，可能需要 $p$-进 $L$-函数/Kummer 同余的新输入。
 4. **$p^7$ 及以上**：见附录 B 的模 $p^7$ 主展开；若将来需要 $p^7\mid\binom{3p}{p}-3$（目前对 $16843,2124679$ 已被 $p^5$ 排除），需要 $H_1\bmod p^6$、$H_2\bmod p^5$、$H_3\bmod p^4$、$H_4\bmod p^3$，可从 Tauraso/Meštrović 的更高阶 Bernoulli 同余或直接计算获得。
 5. **Lean 形式化**：表 2 的两个素数的 $v_p=4$ 是有限模运算，可在 Lean 中通过 `decide`/`norm_num` 对具体整数验证；一般定理（模 $p^4$ 的 $-6p^3B_{p-3}$、模 $p^6$ 恒等式、素数幂归约）需要 Bernoulli 数与调和和的形式化，可先形式化 (3.1),(3.2) 的模运算版本作为中间目标。
 6. **与主证明的分工**：本报告严格处理 $n=p^a$（$a\ge1$，含 $p=2,3$ 的说明）这一分支；对混合素因子 $n=m p^a$，需要结合最大素因子路线/其它子任务的结论。本报告无条件证明了 $p<10^{11}$ 时所有素数幂（$a\ge2$）都不是反例；在 McIntosh 猜想下所有素数幂（任意 $p$）都不是反例。若主报告需要“无条件覆盖全部素数幂”，尚缺的正是 McIntosh 猜想（或至少 $p^4\nmid H_{p-1}$ 对一切 $p$）这一开放命题。
@@ -574,7 +574,8 @@ $$6H_{p-1}-6pH_{p-1}^{(2)}+8p^2H_{p-1}^{(3)}-12p^3H_{p-1}^{(4)}\equiv0\pmod{p^5}
 |---|---|
 | `REPORT.md` | 本报告 |
 | `verify_formula.py` | 核验主展开（模 $p^7$）与 Tauraso 的 $H_1,H_3,H_4$ 公式，$p=11,\dots,47$ |
-| `verify_clean.py` | 核验 (3.1),(3.2),(3.5) 与 $v_p$ 关系，$p=5,\dots,47$ |
+| `verify_clean.py` | 核验 (3.1),(3.2),(3.5) 的 $p^5$/$p^6$ 形式与 $v_p$ 关系，$p=7,\dots,47$ |
+| `verify_p7.py` | 边界情形 $p=7$：核验引理 2.1 与主展开模 $p^6$（精确有理数） |
 | `check_bernoulli_sums.py` | 核验 $S(p-3),S(2p-4),S(p-5),S(p-7)$ 与 Bernoulli 数的 Faulhaber 同余，$p=7,\dots,59$ |
 | `wprime_prod.py` | 直接乘积法算 $\binom{3p}{p}\bmod p^{10}$（$p=16843,2124679$） |
 | `wprime_extra.py` | 直接乘积 + 调和和 + 幂和/Bernoulli 残数 + 恒等式核验（$K=7$，$H_j\bmod p^5$） |
@@ -585,15 +586,15 @@ $$6H_{p-1}-6pH_{p-1}^{(2)}+8p^2H_{p-1}^{(3)}-12p^3H_{p-1}^{(4)}\equiv0\pmod{p^5}
 | `collect_results.py` | 表 2 数据的交叉核验与打印 |
 | `wprime_2124679.log`, `wprime_extra_16843.log`, `wprime_extra_2124679.log`, `harmonic_2124679.log`, `scan_wolstenholme.log`, `results_summary.txt` | 计算日志与结果 |
 
-**复现建议**：直接运行 `python verify_formula.py`、`python verify_clean.py`、`python check_bernoulli_sums.py`、`python small_powers.py`、`python vscan_small.py`；`python wprime_extra.py 16843 2124679`（约 1 分钟；$p=2124679$ 的幂和部分约 35 秒）；`python wprime_prod.py 16843 2124679`（约 5 秒）；`python scan_wolstenholme.py 30000`（约 45 秒）。所有计算只用 Python 3.11 标准库与 sympy 1.14（仅用于小范围精确 Bernoulli 数核验与素数表）。
+**复现建议**：直接运行 `python verify_p7.py`、`python verify_formula.py`、`python verify_clean.py`、`python check_bernoulli_sums.py`、`python small_powers.py`、`python vscan_small.py`、`python collect_results.py`；`python wprime_extra.py 16843 2124679`（约 1 分钟；$p=2124679$ 的幂和部分约 35 秒）；`python wprime_prod.py 16843 2124679`（约 5 秒）；`python scan_wolstenholme.py 30000`（约 45 秒）。所有计算只用 Python 3.11 标准库与 sympy 1.14（仅用于小范围精确 Bernoulli 数核验与素数表）。
 
 ---
 
 ## 附录 B：模 $p^7$ 的进一步展开（数值核验，备用）
 
-对 $p\ge11$，令 $a=H_1/p^2,\ b=H_2/p,\ c=H_3/p^2,\ d=H_4/p\in\mathbb Z_p$。由 §2 的对数展开（保留到 $p^7$，注意 $j=5,6$ 项此时也消失）与 $e^L-1=L+L^2/2\pmod{p^7}$，有
+对 $p\ge11$，令 $a=H_1/p^2,\ b=H_2/p,\ c=H_3/p^2,\ d=H_4/p\in\mathbb Z_p$。由 §2 的对数展开（保留到 $p^7$）与 $e^L-1=L+L^2/2\pmod{p^7}$，有
 $$\binom{3p}{p}-3\equiv p^3\left[6(a-b)+8p^2c-12p^2d+6p^3(a-b)^2\right]\pmod{p^7}.\tag{B.1}$$
-推导：$L=2pH_1-2p^2H_2+\frac83p^3H_3-4p^4H_4+O(p^7)$；$L^2/2$ 中只需 $A_0=2pH_1-2p^2H_2$ 的平方；乘 $3$ 后即得。该式对 $p=11,\dots,47$ 已数值核验（赋值 $\ge7$）。它表明：
+推导：$L=2pH_1-2p^2H_2+\frac83p^3H_3-4p^4H_4+O(p^7)$；$L^2/2$ 中只需 $A_0=2pH_1-2p^2H_2$ 的平方；乘 $3$ 后即得。这里要求 $p\ge11$ 是因为 $j=5,6$ 项：$p\ge11$ 时 $v_p(H_5)\ge2,\ v_p(H_6)\ge1$，故 $\frac{p^5H_5}{5},\frac{p^6H_6}{6}$ 的赋值均 $\ge7$；而 $p=7$ 时 $v_7(H_5)=1,\ v_7(H_6)=0$，这两项赋值恰为 $6$，故 $p=7$ 时 (B.1) 只保证模 $p^6$（`verify_p7.py` 已核验赋值 $\ge6$）。对 $p=11,\dots,47$，(B.1) 已数值核验（赋值 $\ge7$）。它表明：
 - $p^7\mid\binom{3p}{p}-3$ 的充要条件为
   $$6(a-b)+p^2(8c-12d)+6p^3(a-b)^2\equiv0\pmod{p^4},$$
   需要 $a,b\bmod p^4$（即 $H_1\bmod p^6,H_2\bmod p^5$）与 $c,d\bmod p^2$（即 $H_3\bmod p^4,H_4\bmod p^3$）。

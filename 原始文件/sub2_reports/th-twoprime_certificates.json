@@ -1,0 +1,213 @@
+{
+ "N_5": {
+  "p": 5,
+  "M_cube_primes": {
+   "2": 3
+  },
+  "certified_in_log": true
+ },
+ "N_7": {
+  "p": 7,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_11": {
+  "p": 11,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_13": {
+  "p": 13,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_17": {
+  "p": 17,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_19": {
+  "p": 19,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_23": {
+  "p": 23,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_29": {
+  "p": 29,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_31": {
+  "p": 31,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_37": {
+  "p": 37,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_41": {
+  "p": 41,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_43": {
+  "p": 43,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_47": {
+  "p": 47,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_53": {
+  "p": 53,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_59": {
+  "p": 59,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_61": {
+  "p": 61,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_67": {
+  "p": 67,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_71": {
+  "p": 71,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_73": {
+  "p": 73,
+  "M_cube_primes": {
+   "2": 3
+  },
+  "certified_in_log": true
+ },
+ "N_79": {
+  "p": 79,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_83": {
+  "p": 83,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_89": {
+  "p": 89,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_97": {
+  "p": 97,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_101": {
+  "p": 101,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_103": {
+  "p": 103,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_107": {
+  "p": 107,
+  "M_cube_primes": {},
+  "certified_in_log": true
+ },
+ "N_2": {
+  "a": 1,
+  "M_factorization": {},
+  "M_cube_primes": {}
+ },
+ "N_4": {
+  "a": 2,
+  "M_factorization": {
+   "41": 1
+  },
+  "M_cube_primes": {}
+ },
+ "N_8": {
+  "a": 3,
+  "M_factorization": {
+   "167": 1,
+   "367": 1
+  },
+  "M_cube_primes": {}
+ },
+ "N_16": {
+  "a": 4,
+  "M_factorization": {
+   "13367": 1,
+   "14057311": 1
+  },
+  "M_cube_primes": {}
+ },
+ "N_32": {
+  "a": 5,
+  "M_factorization": {
+   "223": 1,
+   "317": 1,
+   "1021": 1,
+   "34293427416833791": 1
+  },
+  "M_cube_primes": {}
+ },
+ "N_64": {
+  "a": 6,
+  "M_factorization": {
+   "103": 1,
+   "5967581968964281": 1,
+   "172561066588831": 1,
+   "5700169351909983737": 1
+  },
+  "M_cube_primes": {}
+ },
+ "N_25": {
+  "p": 5,
+  "a": 2,
+  "factorization": {
+   "3": 1,
+   "5": 3,
+   "19": 1,
+   "7380848721564757": 1
+  },
+  "cube_primes": {
+   "5": 3
+  }
+ },
+ "N_49": {
+  "p": 7,
+  "a": 2,
+  "factorization": {
+   "3": 1,
+   "7": 3,
+   "37": 1,
+   "599": 1,
+   "2616869": 1,
+   "61147527392503": 1,
+   "825421992173": 1
+  },
+  "cube_primes": {
+   "7": 3
+  }
+ }
+}

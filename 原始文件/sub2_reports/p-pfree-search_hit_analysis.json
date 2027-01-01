@@ -24,8 +24,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -164,8 +166,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -257,8 +261,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -350,8 +356,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -442,8 +450,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -526,8 +536,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -603,8 +615,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -682,8 +696,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -775,8 +791,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -867,8 +885,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -951,8 +971,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -1113,8 +1135,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -1191,8 +1215,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -1438,8 +1464,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -1591,8 +1619,10 @@
    {
     "prime": 2,
     "exp": 17,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -1668,8 +1698,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -1840,8 +1872,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -1933,8 +1967,10 @@
    {
     "prime": 2,
     "exp": 12,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -2122,8 +2158,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -2238,8 +2276,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -2343,8 +2383,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -2507,8 +2549,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -2598,8 +2642,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -2678,8 +2724,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -2963,8 +3011,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -3048,8 +3098,10 @@
    {
     "prime": 2,
     "exp": 21,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -3558,8 +3610,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -3645,8 +3699,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -3745,8 +3801,10 @@
    {
     "prime": 2,
     "exp": 12,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -4043,8 +4101,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -4156,8 +4216,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -4242,8 +4304,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -4337,8 +4401,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -4529,8 +4595,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -4622,8 +4690,10 @@
    {
     "prime": 2,
     "exp": 11,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -4717,8 +4787,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -4823,8 +4895,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -4911,8 +4985,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -5017,8 +5093,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -5188,8 +5266,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -5282,8 +5362,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -5467,8 +5549,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -5558,8 +5642,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -5636,8 +5722,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -5723,8 +5811,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -5825,8 +5915,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -5932,8 +6024,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -6093,8 +6187,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -6179,8 +6275,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -6273,8 +6371,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -6374,8 +6474,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -6474,8 +6576,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -6566,8 +6670,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -6653,8 +6759,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -6753,8 +6861,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -6922,8 +7032,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -7009,8 +7121,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -7195,8 +7309,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -7295,8 +7411,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -7389,8 +7507,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -7490,8 +7610,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -7590,8 +7712,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -7684,8 +7808,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -7783,8 +7909,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -7947,8 +8075,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -8049,8 +8179,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -8157,8 +8289,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -8342,8 +8476,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -8437,8 +8573,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -8543,8 +8681,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -8625,8 +8765,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 37,
@@ -8688,8 +8830,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -8766,8 +8910,10 @@
    {
     "prime": 2,
     "exp": 13,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -8852,8 +8998,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -8945,8 +9093,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -9040,8 +9190,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -9239,8 +9391,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -9401,8 +9555,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -9486,8 +9642,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -9573,8 +9731,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -9671,8 +9831,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -9749,8 +9911,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -9838,8 +10002,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -9954,8 +10120,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -10062,8 +10230,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -10246,8 +10416,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -10332,8 +10504,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -10425,8 +10599,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -10520,8 +10696,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -10625,8 +10803,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 19,
@@ -10705,8 +10885,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 19,
@@ -10805,8 +10987,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -10899,8 +11083,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -10996,8 +11182,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -11067,8 +11255,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -11152,8 +11342,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -11238,8 +11430,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -11332,8 +11526,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -11431,8 +11627,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -11516,8 +11714,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -11696,8 +11896,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -11795,8 +11997,10 @@
    {
     "prime": 2,
     "exp": 15,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -11882,8 +12086,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -11983,8 +12189,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12085,8 +12293,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12192,8 +12402,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12287,8 +12499,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12393,8 +12607,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12480,8 +12696,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -12578,8 +12796,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12657,8 +12877,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12751,8 +12973,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -12944,8 +13168,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -13037,8 +13263,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -13241,8 +13469,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -13348,8 +13578,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -13444,8 +13676,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -13560,8 +13794,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -13667,8 +13903,10 @@
    {
     "prime": 2,
     "exp": 14,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -13759,8 +13997,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -13935,8 +14175,10 @@
    {
     "prime": 2,
     "exp": 18,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 29,
@@ -14007,8 +14249,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -14102,8 +14346,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -14208,8 +14454,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -14294,8 +14542,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 19,
@@ -14387,8 +14637,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -14658,8 +14910,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -14751,8 +15005,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -14921,8 +15177,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -15014,8 +15272,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -15109,8 +15369,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -15386,8 +15648,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 29,
@@ -15478,8 +15742,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -15816,8 +16082,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 29,
@@ -15890,8 +16158,10 @@
    {
     "prime": 2,
     "exp": 11,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -16000,8 +16270,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -16114,8 +16386,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 31,
@@ -16208,8 +16482,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -16308,8 +16584,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -16402,8 +16680,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -16588,8 +16868,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -16688,8 +16970,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -16889,8 +17173,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -17069,8 +17355,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -17171,8 +17459,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -17352,8 +17642,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -17423,8 +17715,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -17510,8 +17804,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -17610,8 +17906,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -17703,8 +18001,10 @@
    {
     "prime": 2,
     "exp": 11,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -17795,8 +18095,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -17879,8 +18181,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -17957,8 +18261,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -18044,8 +18350,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -18144,8 +18452,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -18238,8 +18548,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -18337,8 +18649,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -18423,8 +18737,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -18518,8 +18834,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -18627,8 +18945,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -18735,8 +19055,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -18836,8 +19158,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -19019,8 +19343,10 @@
    {
     "prime": 2,
     "exp": 14,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -19190,8 +19516,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 23,
@@ -19379,8 +19707,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -19486,8 +19816,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 59,
@@ -19580,8 +19912,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -19679,8 +20013,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -19765,8 +20101,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -19860,8 +20198,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -19968,8 +20308,10 @@
    {
     "prime": 2,
     "exp": 13,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -20067,8 +20409,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -20152,8 +20496,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -20238,8 +20584,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -20333,8 +20681,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -20445,8 +20795,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -20576,8 +20928,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -20690,8 +21044,10 @@
    {
     "prime": 2,
     "exp": 20,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -20785,8 +21141,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 19,
@@ -20894,8 +21252,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -21095,8 +21455,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -21195,8 +21557,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -21290,8 +21654,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -21398,8 +21764,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -21599,8 +21967,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -21695,8 +22065,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -21811,8 +22183,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -21921,8 +22295,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -22118,8 +22494,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 37,
@@ -22197,8 +22575,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -22357,8 +22737,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -22527,8 +22909,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -22605,8 +22989,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -22692,8 +23078,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -22877,8 +23265,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 29,
@@ -22970,8 +23360,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -23066,8 +23458,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -23181,8 +23575,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -23281,8 +23677,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -23375,8 +23773,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -23587,8 +23987,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -23701,8 +24103,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -23882,8 +24286,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -23997,8 +24403,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -24099,8 +24507,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -24300,8 +24710,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -24400,8 +24812,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -24495,8 +24909,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -24604,8 +25020,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -24711,8 +25129,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -24922,8 +25342,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25024,8 +25446,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25135,8 +25559,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25359,8 +25785,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25468,8 +25896,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25576,8 +26006,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -25678,8 +26110,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -25786,8 +26220,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25887,8 +26323,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -25987,8 +26425,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -26083,8 +26523,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -26311,8 +26753,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -26467,8 +26911,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -26552,8 +26998,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -26636,8 +27084,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -26714,8 +27164,10 @@
    {
     "prime": 2,
     "exp": 13,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -26801,8 +27253,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -26904,8 +27358,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -27019,8 +27475,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -27118,8 +27576,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -27205,8 +27665,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -27397,8 +27859,10 @@
    {
     "prime": 2,
     "exp": 13,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -27485,8 +27949,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -27594,8 +28060,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -27703,8 +28171,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -27906,8 +28376,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -28020,8 +28492,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -28116,8 +28590,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -28323,8 +28799,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -28417,8 +28895,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -28519,8 +28999,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -28629,8 +29111,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -28742,8 +29226,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -28830,8 +29316,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -29040,8 +29528,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -29148,8 +29638,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -29249,8 +29741,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -29351,8 +29845,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -29459,8 +29955,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -29558,8 +30056,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -29755,8 +30255,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -29863,8 +30365,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -29965,8 +30469,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -30183,8 +30689,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -30294,8 +30802,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -30416,8 +30926,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -30720,8 +31232,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -30827,8 +31341,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -30922,8 +31438,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -31030,8 +31548,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -31130,8 +31650,10 @@
    {
     "prime": 2,
     "exp": 8,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 23,
@@ -31224,8 +31746,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -31325,8 +31849,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -31500,8 +32026,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 19,
@@ -31580,8 +32108,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -31681,8 +32211,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -31781,8 +32313,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 17,
@@ -31872,8 +32406,10 @@
    {
     "prime": 2,
     "exp": 6,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -32044,8 +32580,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -32140,8 +32678,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -32252,8 +32792,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -32416,8 +32958,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -32906,8 +33450,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -33006,8 +33552,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -33100,8 +33648,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -33285,8 +33835,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -33564,8 +34116,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -33819,8 +34373,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -33913,8 +34469,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -34012,8 +34570,10 @@
    {
     "prime": 2,
     "exp": 9,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -34200,8 +34760,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -34301,8 +34863,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -34403,8 +34967,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -34511,8 +35077,10 @@
    {
     "prime": 2,
     "exp": 7,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -34613,8 +35181,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -34719,8 +35289,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -34806,8 +35378,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -34904,8 +35478,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 13,
@@ -34982,8 +35558,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35067,8 +35645,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35154,8 +35734,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35253,8 +35835,10 @@
    {
     "prime": 2,
     "exp": 4,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35338,8 +35922,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -35423,8 +36009,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -35510,8 +36098,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35611,8 +36201,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -35710,8 +36302,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35798,8 +36392,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -35999,8 +36595,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -36098,8 +36696,10 @@
    {
     "prime": 2,
     "exp": 10,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -36339,8 +36939,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -36441,8 +37043,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -36548,8 +37152,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -36642,8 +37248,10 @@
    {
     "prime": 2,
     "exp": 2,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 7,
@@ -36742,8 +37350,10 @@
    {
     "prime": 2,
     "exp": 12,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -36837,8 +37447,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -36945,8 +37557,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -37046,8 +37660,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -37145,8 +37761,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -37232,8 +37850,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 29,
@@ -37331,8 +37951,10 @@
    {
     "prime": 2,
     "exp": 1,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 11,
@@ -37418,8 +38040,10 @@
    {
     "prime": 2,
     "exp": 5,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,
@@ -37519,8 +38143,10 @@
    {
     "prime": 2,
     "exp": 3,
-    "C3M_M_mod_r3": 0,
-    "pass_necessary": false
+    "v_r_C_minus_3": 0,
+    "pass_necessary": false,
+    "pass_exact": false,
+    "note": "r=2 exact valuation; lift is C(3n,n)==5*C(3N,N) mod 8"
    },
    {
     "prime": 5,

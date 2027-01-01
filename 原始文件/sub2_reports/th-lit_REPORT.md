@@ -33,7 +33,7 @@
      \binom{3p^k}{p^k}\equiv \binom{3p}{p}\pmod{p^6}\qquad(k\ge2).
      \tag{PP}
      \]
-     因此 \(n=p^k\;(k\ge2)\) 是 (P) 的反例，**当且仅当** \(\binom{3p}{p}\equiv3\pmod{p^6}\)；且此时 \(p^2\) 已经是反例。这恰好是 Left to Solve R2 的假设 H1（"\(\forall p\ge5,\ \binom{3p}{p}\not\equiv3\bmod p^6\)"）。R2 的公开 Lean 定理 `primePower_criterion` 进一步断言 H1 与"所有真素数幂均不满足"等价；本报告对此给出独立的初等/标准论证（§5）。
+     因此：**存在** \(k\ge2\) 使 \(n=p^k\) 是 (P) 的反例，**当且仅当** \(\binom{3p}{p}\equiv3\pmod{p^6}\)；且此时 \(p^2\) 已经是反例（\(k=2\) 时这是充要条件；\(k\ge3\) 时该同余只给出必要条件，不自动保证 \(p^k\) 通过）。这恰好是 Left to Solve R2 的假设 H1（"\(\forall p\ge5,\ \binom{3p}{p}\not\equiv3\bmod p^6\)"）。R2 的公开 Lean 定理 `primePower_criterion` 进一步断言 H1 与"所有真素数幂均不满足"等价；本报告对此给出独立的初等/标准论证（§5）。
    - 由 Glaisher 展开，\(\binom{3p}{p}\equiv3\pmod{p^4}\iff p\) 是 **Wolstenholme 素数**（\(p\mid\mathrm{num}(B_{p-3})\)）。已知仅两个：\(16843\)、\(2124679\)；Booker–Hathi–Mossinghoff–Trudgian (2022) 证明 \(10^{11}\) 以下没有更多。
    - **本报告用精确整数 `math.comb` 复核**：对这两个素数均有
      \[
@@ -289,18 +289,20 @@ Ljunggren/Jacobsthal/Meštrović (37)–(39)、Zhao (42)、Helou–Terjanian (43
 **证明**：对每个 \(2\le j\le k\)，在 (39) 中取 \(n=3,m=1,a=j\)，得
 \(\binom{3p^j}{p^j}\equiv\binom{3p^{j-1}}{p^{j-1}}\pmod{p^{3j}}\)。由于 \(j\ge2\) 时 \(3j\ge6\)，这些同余模 \(p^6\) 都成立；相加即得 (PP)。\(\square\)
 
-**推论 2（[已证-本报告推导]）**：设 \(p\ge5\) 为素数、\(k\ge2\)。
+**推论 2（[已证-本报告推导]）**：设 \(p\ge5\) 为素数。则
 \[
-p^{3k}\mid \binom{3p^k}{p^k}-3
+\exists k\ge2:\ p^{3k}\mid \binom{3p^k}{p^k}-3
+\iff p^6\mid \binom{3p^2}{p^2}-3
 \iff \binom{3p}{p}\equiv3\pmod{p^6}.
 \tag{PP2}
 \]
-特别地：
-1. 若 \(\binom{3p}{p}\not\equiv3\pmod{p^6}\)，则所有 \(p^k\;(k\ge2)\) 都不是 (P) 的反例；
-2. 若存在某个 \(k\ge2\) 使 \(p^k\) 是反例，则 \(p^2\) 已经是反例；
-3. 任何这样的 \(p\) 必为 Wolstenholme 素数（因 \(\binom{3p}{p}\equiv3\bmod p^6\Rightarrow\bmod p^4\)，用 (WP)）。
+等价地：
+1. \(p^2\) 是 (P) 的反例 \(\iff \binom{3p}{p}\equiv3\pmod{p^6}\)。注意对 \(k\ge3\)，(PP) 只给出 \(\binom{3p^k}{p^k}\equiv\binom{3p}{p}\bmod p^6\)，因此该同余是 \(p^k\) 成为反例的**必要**条件，但不自动充分；\(p^3,p^4,\dots\) 是否通过需另行判断。
+2. 若存在某个 \(k\ge2\) 使 \(p^k\) 是反例，则 \(p^2\) 已经是反例，且 \(\binom{3p}{p}\equiv3\bmod p^6\)；反之若 \(\binom{3p}{p}\equiv3\bmod p^6\)，则 \(p^2\) 是反例。
+3. 若 \(\binom{3p}{p}\not\equiv3\pmod{p^6}\)，则所有 \(p^k\;(k\ge2)\) 都不是 (P) 的反例。
+4. 任何使上述条件成立的 \(p\) 必为 Wolstenholme 素数（因 \(\binom{3p}{p}\equiv3\bmod p^6\Rightarrow\bmod p^4\)，用 (WP)）。
 
-**证明**："\(\Leftarrow\)"：若 \(\binom{3p}{p}\equiv3\bmod p^6\)，由 (PP)（\(k=2\)）得 \(\binom{3p^2}{p^2}\equiv\binom{3p}{p}\equiv3\bmod p^6=(p^2)^3\)，故 \(p^2\) 是反例，当然 \(k=2\) 成立。"\(\Rightarrow\)"：若 \(p^{3k}\mid\binom{3p^k}{p^k}-3\)，因 \(p^6\mid p^{3k}\)（\(k\ge2\)），有 \(\binom{3p^k}{p^k}\equiv3\bmod p^6\)；再由 (PP) 得 \(\binom{3p}{p}\equiv3\bmod p^6\)。最后，\(p^4\mid p^6\) 结合 (WP) 得 \(p\) 为 Wolstenholme 素数。\(\square\)
+**证明**：由 (PP)（\(k=2\)）得 \(\binom{3p^2}{p^2}\equiv\binom{3p}{p}\pmod{p^6}\)，故 \(p^6\mid\binom{3p^2}{p^2}-3\iff\binom{3p}{p}\equiv3\bmod p^6\)；这是前两个等价。若存在 \(k\ge2\) 使 \(p^{3k}\mid\binom{3p^k}{p^k}-3\)，因 \(p^6\mid p^{3k}\)，有 \(\binom{3p^k}{p^k}\equiv3\bmod p^6\)；再由 (PP) 得 \(\binom{3p}{p}\equiv3\bmod p^6\)。反过来若 \(\binom{3p}{p}\equiv3\bmod p^6\)，则上式取 \(k=2\) 得 \(p^2\) 是反例，故存在性成立。第 4 条由模 \(p^4\) 与 (WP) 得。\(\square\)
 
 **与 Left to Solve R2 的对应**：R2 的 H1 原文是
 `∀ p : ℕ, p.Prime → 5 ≤ p → ¬ (3*p).choose p ≡ 3 [MOD p^6]`。
@@ -400,7 +402,7 @@ n=3\ \text{通过};\qquad n=9,27,81,\dots\ \text{全部失败}.
 | \(n=3^k,\ k\ge2\) | 否（\(v_3=4<3k\)） | §5.3 初等证明 |
 | \(n=2^k,\ k\ge1\) | 否（\(v_2=2<3k\)） | §5.3 初等证明 |
 | \(n=p^k,\ p\ge5,\ k\ge2,\ p<10^{11}\) | 否 | (PP2)+(WP)+Booker et al.+精确计算（命题3） |
-| \(n=p^k,\ p\ge10^{11}\) | 当且仅当 \(\binom{3p}{p}\equiv3\bmod p^6\)；若存在则 \(p^2\) 已是反例 | (PP2)；条件即 R2.H1，open |
+| \(n=p^k,\ p\ge10^{11}\) | 所有 \(k\ge2\) 均非反例 \(\iff\binom{3p}{p}\not\equiv3\bmod p^6\)；若 \(\binom{3p}{p}\equiv3\bmod p^6\) 则 \(p^2\) 已是反例（\(p^3,\dots\) 需另行判断） | (PP2)；条件即 R2.H1，open |
 
 ### 5.4 混合合数（至少两个不同素因子）：公开归约与缺口
 
@@ -424,7 +426,7 @@ n=3\ \text{通过};\qquad n=9,27,81,\dots\ \text{全部失败}.
 
 **R3（science-prince）**：
 
-- H1：对 \(p\ge128\) 的配对逆元和条件 (R3.H1)；`primePower_criterion` 说明它与 \(p<128\) 有限证书一起等价于所有真素数幂被排除。这是另一条（不使用 Jacobsthal 提升）证明素数幂分支的路线。
+- H1：对 \(p\ge128\) 的配对逆元和条件 (R3.H1)；`primePower_criterion` 说明它与 \(p<128\) 有限证书一起等价于所有真素数幂被排除。这是一条以配对逆元和刻画素数幂分支的路线，与 R2 的 Jacobsthal 提升路线互相独立，可用于交叉核对。
 - H2：混合 \(n\)（\(n>1\)、`primeFactors.Nontrivial`、\(3\nmid n\)）、无进位条件、且每个 \(p>2\) 的余因子 \(m\) 满足 \(m>11\)、\(p<2^m\)、\(\binom{3m}{m}\equiv3\pmod{p^3}\) 时，存在 \(p\mid n\) 使
   \[
   \binom{3(n/p)}{n/p}\cdot
